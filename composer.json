@@ -1,0 +1,17 @@
+
+{
+    "autoload": {
+        "psr-4": {
+            "Bases\\": "bases/",
+            "Controllers\\": "controllers/",
+            "Models\\": "models/",
+            "Utils\\": "utils/"
+        }
+    },
+    "config": {
+        "platform-check": false,
+        "platform": {
+        "php": "8.2.12"
+        }
+    }
+}

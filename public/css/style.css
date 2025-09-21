@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Source+Sans+Pro:wght@300;400;600;700&display=swap');
+
+.font-titre {
+  font-family: 'Abril Fatface', serif;
+}
+
+.font-source-sans-pro {
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+.font-texte {
+  font-family: 'Source Sans Pro', sans-serif;
+}
